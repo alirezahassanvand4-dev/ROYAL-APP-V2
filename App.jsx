@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Crown, Home, Mic, Music2, Search, Settings, Trophy, Gamepad2, Users, Play, Pause, Headphones, Video } from "lucide-react";
-import { supabase } from "./lib/supabase";
+import import { supabase } from "./supabase";
 
 const tg = window.Telegram?.WebApp;
 
